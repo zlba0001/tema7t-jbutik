@@ -3,3 +3,64 @@
   padding: 0;
   box-sizing: border-box;
 }
+
+/* = FORSIDE (mobile-first) = */
+
+.site_header {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  background-color: #333;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+nav {
+  text-decoration: none;
+  color: #333;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+}
+
+/* FORSIDE (Kategorier som grid) */
+
+h2 {
+  text-align: center;
+  margin: 2rem 0;
+  margin-top: 5rem;
+}
+
+.category_list_container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+  margin-top: 5rem;
+}
+
+.category_list_container a {
+  background: #888;
+  color: #fff;
+  text-decoration: none;
+  padding: 2rem;
+  text-align: center;
+  border-radius: 8px;
+  font-size: 1.2rem;
+}
+
+/* DESKTOP VERSION til index.html */
+@media (min-width: 900px) {
+  .category_list_container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* = PRODUKTSIDE mobilefirst = */
