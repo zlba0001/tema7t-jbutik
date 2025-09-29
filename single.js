@@ -1,10 +1,12 @@
 console.log("product loaded…");
 
-const id = 1525;
+// const id = 1525;
+const id = new URLSearchParams(window.location.search).get("id");
+
 const productUrl = "https://kea-alt-del.dk/t7/api/products/" + id;
 const productContainer = document.querySelector(".produkt_detalje");
 
-console.log("produkt: ", productUrl);
+console.log("produkt:", productUrl);
 
 function getData() {
   fetch(productUrl)
