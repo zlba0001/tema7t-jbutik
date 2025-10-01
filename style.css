@@ -38,9 +38,8 @@ nav a {
 
 h2 {
   text-align: center;
-  margin: 2rem 0;
   margin-top: 5rem;
-  font-family: "yeezy_tstar-heavy-webfont.ttf", sans-serif;
+  font-family: sans-serif;
 }
 
 .category_list_container {
@@ -49,18 +48,25 @@ h2 {
   gap: 2rem;
   padding: 2rem;
   max-width: 900px;
-  margin: 0 auto;
-  margin-top: 5rem;
+  margin: 5rem auto 0;
 }
 
-.category_list_container a {
+.category_card {
   background: #888;
-  color: #fff;
-  text-decoration: none;
+  border-radius: 8px;
   padding: 2rem;
   text-align: center;
-  border-radius: 8px;
+}
+
+.category_card a {
+  color: #fff;
+  text-decoration: none;
   font-size: 1.2rem;
+  display: block;
+}
+.category_card:hover {
+  background: #555;
+  transition: background 0.3s ease;
 }
 
 /* DESKTOP VERSION til index.html */
@@ -140,6 +146,10 @@ h2 {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
   transform: translateY(-4px);
   transition: all 0.2s ease-in-out;
+}
+
+.produkt_kort_udsolgt img {
+  opacity: 0.3;
 }
 
 .price {
